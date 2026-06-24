@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{js,jsx}'],theme:{extend:{colors:{ink:'#020403',emeraldx:'#13e7a4',mintsoft:'#9af7cf'},boxShadow:{glow:'0 0 0 1px rgba(19,231,164,.15),0 28px 90px rgba(0,0,0,.48)'},backgroundImage:{grid:'linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)'}}},plugins:[]};
